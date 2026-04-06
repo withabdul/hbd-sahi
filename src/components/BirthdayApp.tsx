@@ -4,11 +4,13 @@ import FoldedCard from './FoldedCard';
 import FilmStrip from './FilmStrip';
 import Tracklist from './Tracklist';
 import CursorTrail from './CursorTrail';
+import ConfettiHearts from './ConfettiHearts';
 
 const BirthdayApp = () => {
   return (
     <AudioProvider>
       <CursorTrail />
+      <ConfettiHearts />
       
       <main className="relative z-10 px-4 py-20 flex flex-col items-center min-h-screen">
         {/* Header / Intro - More subtle */}
@@ -37,7 +39,10 @@ const BirthdayApp = () => {
         </section>
 
         {/* Footer */}
-        <footer className="mt-32 pb-10 text-center opacity-70">
+        <footer 
+          className="mt-32 pb-20 text-center opacity-70 cursor-pointer footer-confetti-trigger"
+          onClick={() => window.dispatchEvent(new CustomEvent('trigger-full-confetti'))}
+        >
           <p className="font-mono text-lg uppercase tracking-widest">
             built in love, Shohih Abdul
           </p>

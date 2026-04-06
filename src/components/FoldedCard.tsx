@@ -14,7 +14,7 @@ const FoldedCard = () => {
   };
 
   return (
-    <div className="relative flex items-center justify-center h-[500px] w-full perspective-1000">
+    <div className="relative flex items-center justify-center h-[500px] w-full perspective-1000 folded-card-container">
       <motion.div
         className="relative w-80 h-[450px] cursor-pointer preserve-3d"
         onClick={handleOpen}
